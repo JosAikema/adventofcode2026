@@ -10,4 +10,4 @@ var arr = payload splitBy /\r?\n/
     (dupNumber: toNumber(value[0])),
     (count: sizeOf(value))
 }) filter ($ != {}) 
-orderBy $.count),3).dupNumber) reduce ($ * $$)
+orderBy -$.count),3).dupNumber) reduce ($ * $$)
